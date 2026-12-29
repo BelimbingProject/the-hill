@@ -22,8 +22,8 @@ from . import live as _live
 # for, and is only a default.
 REPOS = [r.strip() for r in os.environ.get(
     "HILL_REPOS",
-    "BelimbingApp/blb-people,BelimbingApp/ai-team,BelimbingApp/belimbing,"
-    "BelimbingApp/blb-people-connector,SB-Tape/blb-sbg").split(",") if r.strip()]
+    "BelimbingProject/blb-people,BelimbingProject/ai-team,BelimbingProject/belimbing,"
+    "BelimbingProject/blb-people-connector").split(",") if r.strip()]
 
 # Every read that failed this pass. The board's whole dataset comes through
 # gh(), and returning None on failure made an unreachable repository look
