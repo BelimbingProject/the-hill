@@ -27,8 +27,8 @@ class ParseKeyTest(unittest.TestCase):
         self.assertEqual(floor.parse_key("blb-people#476", REPOS), ("Owner/blb-people", 476))
 
     def test_a_fully_qualified_key_needs_no_configuration(self):
-        self.assertEqual(floor.parse_key("SB-Tape/sbg-belim#70", REPOS),
-                         ("SB-Tape/sbg-belim", 70))
+        self.assertEqual(floor.parse_key("Acme/acme-belim#70", REPOS),
+                         ("Acme/acme-belim", 70))
 
     def test_an_unknown_short_name_is_none_rather_than_a_guess(self):
         self.assertIsNone(floor.parse_key("not-a-repo#1", REPOS))
